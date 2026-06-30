@@ -1,0 +1,35 @@
+.FormSection{
+  background-attachment: black;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+.dev{
+  width:2rem;
+  height:2rem;
+
+}
+.input{
+  display:flex;
+  flex-direction:column;
+}
+.NavSection{
+  border: 1px border red;
+  background-color: blue;
+}
+.NavSection ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.NavSection ul li {
+  color: black;
+  cursor: pointer;
+}
+
+.NavSection ul li:hover {
+  color: blue;
+  display:inline-flex;
+  margin:20px;
+}
